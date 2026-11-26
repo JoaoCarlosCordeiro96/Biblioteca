@@ -652,8 +652,8 @@
         "Sci-Fi"
       ],
       "themes": [],
-      "series": null,
-      "volumeNumber": null,
+      "series": "Guerra do Velho",
+      "volumeNumber": 1,
       "readYear": 2025,
       "readCount": 1,
       "rating": 7.5,
@@ -2339,6 +2339,46 @@
       "pagesSource": "https://new.editoraarqueiro.com.br/livro/o-buraco-da-agulha/",
       "publicationYearSource": "https://www.aabbportoalegre.com.br/biblioteca/detalhes/o-buraco-da-agulha/4152",
       "metadataCheckedAt": "2026-11-12"
+    },
+    {
+      "id": "068",
+      "title": "As Brigadas Fantasma",
+      "author": "John Scalzi",
+      "originalTitle": "The Ghost Brigades",
+      "publicationYear": 2006,
+      "country": "Estados Unidos",
+      "originalLanguage": "Inglês",
+      "publisher": "Aleph",
+      "editionYear": 2017,
+      "editionReference": "Edição brasileira Aleph, lançamento em 25/08/2017, brochura, tradução de Petê Rissatti, 376 páginas, ISBN 9788576573777.",
+      "pages": 376,
+      "isbn": "9788576573777",
+      "genre": [
+        "Aventura",
+        "Sci-Fi"
+      ],
+      "themes": [
+        "Identidade",
+        "Ética",
+        "Conspiração política",
+        "Guerra interestelar"
+      ],
+      "series": "Guerra do Velho",
+      "volumeNumber": 2,
+      "readYear": 2026,
+      "readCount": 1,
+      "rating": 7.5,
+      "recommend": true,
+      "evaluationScope": "individual",
+      "review": null,
+      "personalNotes": null,
+      "cover": "https://aleph.com.br/cdn/shop/files/Alp_1SiteNovo_4CadastroSimples_BrigadasFantasma.png?v=1714520221",
+      "status": "lido",
+      "coverSource": "https://aleph.com.br/products/as-brigadas-fantasma",
+      "coverEditionReference": "Capa oficial da edição brasileira Aleph, 2017; ISBN 9788576573777, 376 páginas. Exemplar efetivamente lido não confirmado.",
+      "pagesSource": "https://aleph.com.br/products/as-brigadas-fantasma",
+      "publicationYearSource": "https://whatever.scalzi.com/about/books-by-john-scalzi/",
+      "metadataCheckedAt": "2026-11-26"
     }
   ]
 }
