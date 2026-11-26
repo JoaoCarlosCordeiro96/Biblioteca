@@ -3,8 +3,8 @@ Catálogo literário de leituras, avaliações e resenhas.
 
 ## Estado do catálogo
 
-- 67 livros/volumes registrados.
-- 67 capas cadastradas no catálogo.
+- 68 livros/volumes registrados.
+- 68 capas cadastradas no catálogo.
 - As capas são exibidas a partir dos endereços registrados em `livros.json`.
 
 ## Imagem de fundo
