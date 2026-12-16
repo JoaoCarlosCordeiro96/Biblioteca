@@ -2419,6 +2419,46 @@
       "pagesSource": "https://aleph.com.br/collections/todos-os-titulos/products/o-conto-de-zoe",
       "publicationYearSource": "https://whatever.scalzi.com/2008/08/19/zoes-tale-now-out/",
       "metadataCheckedAt": "2026-12-16"
+    },
+    {
+      "id": "070",
+      "title": "A Última Colônia",
+      "author": "John Scalzi",
+      "originalTitle": "The Last Colony",
+      "publicationYear": 2007,
+      "country": "Estados Unidos",
+      "originalLanguage": "Inglês",
+      "publisher": "Aleph",
+      "editionYear": 2019,
+      "editionReference": "Edição brasileira Aleph, 1ª edição, lançamento em 10/07/2019, brochura, tradução de Petê Rissatti, 360 páginas, ISBN 9788576574477. Edição de referência; exemplar lido não confirmado.",
+      "pages": 360,
+      "isbn": "9788576574477",
+      "genre": [
+        "Aventura",
+        "Sci-Fi"
+      ],
+      "themes": [
+        "Colonização espacial",
+        "Expansão humana",
+        "Disputa política",
+        "Diplomacia interestelar"
+      ],
+      "series": "Guerra do Velho",
+      "volumeNumber": 3,
+      "readYear": 2026,
+      "readCount": 1,
+      "rating": 7.5,
+      "recommend": true,
+      "evaluationScope": "individual",
+      "review": null,
+      "personalNotes": null,
+      "cover": "https://aleph.com.br/cdn/shop/files/AUltimaColoniaCadastroSiteAleph1.png?v=1714521332&width=120",
+      "status": "lido",
+      "coverSource": "https://aleph.com.br/products/a-ultima-colonia",
+      "coverEditionReference": "Capa oficial da edição brasileira Aleph, 2019; ISBN 9788576574477, 360 páginas.",
+      "pagesSource": "https://aleph.com.br/products/a-ultima-colonia",
+      "publicationYearSource": "https://whatever.scalzi.com/about/books-by-john-scalzi/",
+      "metadataCheckedAt": "2026-12-16"
     }
   ]
 }
