@@ -2379,6 +2379,46 @@
       "pagesSource": "https://aleph.com.br/products/as-brigadas-fantasma",
       "publicationYearSource": "https://whatever.scalzi.com/about/books-by-john-scalzi/",
       "metadataCheckedAt": "2026-11-26"
+    },
+    {
+      "id": "069",
+      "title": "O Conto de Zoe",
+      "author": "John Scalzi",
+      "originalTitle": "Zoe's Tale",
+      "publicationYear": 2008,
+      "country": "Estados Unidos",
+      "originalLanguage": "Inglês",
+      "publisher": "Aleph",
+      "editionYear": 2023,
+      "editionReference": "Edição brasileira Aleph, lançamento em 08/09/2023, brochura, tradução de Adriano Scandolara, 344 páginas, ISBN 9788576575818.",
+      "pages": 344,
+      "isbn": "9788576575818",
+      "genre": [
+        "Aventura",
+        "Sci-Fi"
+      ],
+      "themes": [
+        "Colonização espacial",
+        "Identidade",
+        "Diplomacia interestelar"
+      ],
+      "series": "Guerra do Velho",
+      "volumeNumber": 4,
+      "readYear": 2026,
+      "finishedDate": "2026-12-15",
+      "readCount": 1,
+      "rating": 8,
+      "recommend": true,
+      "evaluationScope": "individual",
+      "review": null,
+      "personalNotes": "Considerado pelo leitor o melhor livro da série até agora.",
+      "cover": "https://aleph.com.br/cdn/shop/files/alp_7BoxGuerraDoVelho2_1ContodeZoe_1Cadastro0.png?v=1707230935&width=1200",
+      "status": "lido",
+      "coverSource": "https://aleph.com.br/collections/todos-os-titulos/products/o-conto-de-zoe",
+      "coverEditionReference": "Capa oficial da edição brasileira Aleph, 2023; ISBN 9788576575818, 344 páginas. O exemplar efetivamente lido não foi confirmado.",
+      "pagesSource": "https://aleph.com.br/collections/todos-os-titulos/products/o-conto-de-zoe",
+      "publicationYearSource": "https://whatever.scalzi.com/2008/08/19/zoes-tale-now-out/",
+      "metadataCheckedAt": "2026-12-16"
     }
   ]
 }
