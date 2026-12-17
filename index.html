@@ -11,7 +11,7 @@
   --bg:#100a06;--panel:#1a120d;--panel-2:#21170f;--line:#67492b;--line-soft:#44301f;
   --ink:#f5ead7;--muted:#c0ad91;--gold:#d9aa61;--gold-bright:#f2cf92;--gold-dark:#9a713d;
   --green:#91c99a;--red:#d58b7e;--shadow:0 18px 45px rgba(0,0,0,.38);
-  --library-bg:url("https://images.unsplash.com/photo-1739918075668-fc7844c6d921?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000");
+  --library-bg:url("https://images.unsplash.com/photo-1739918075668-fc7844c6d921?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=45&w=1600");
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
@@ -20,7 +20,7 @@ body{
   background-image:linear-gradient(180deg,rgba(10,6,3,.38),rgba(10,6,3,.72) 34%,rgba(10,6,3,.88)),
     linear-gradient(90deg,rgba(10,6,3,.18),rgba(10,6,3,.54) 18%,rgba(10,6,3,.56) 82%,rgba(10,6,3,.18)),var(--library-bg);
   background-size:cover,cover,cover;background-position:center,center,center 35%;
-  background-attachment:fixed;background-repeat:no-repeat;
+  background-attachment:scroll;background-repeat:no-repeat;
 }
 body.drawer-open{overflow:hidden}
 [hidden]{display:none!important}
@@ -30,7 +30,7 @@ a{color:inherit}
   border-bottom:1px solid rgba(217,170,97,.46);
   background:linear-gradient(90deg,rgba(10,6,3,.72),rgba(24,15,9,.52) 50%,rgba(10,6,3,.72)),var(--library-bg);
   background-size:cover;background-position:center 28%;
-  box-shadow:0 8px 28px rgba(0,0,0,.32);backdrop-filter:blur(4px);
+  box-shadow:0 5px 18px rgba(0,0,0,.22);
 }
 .site-header:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.23))}
 .header-inner{
@@ -51,7 +51,7 @@ a{color:inherit}
   padding:0 34px 54px;min-height:calc(100vh - 88px);
   background:linear-gradient(90deg,rgba(12,8,5,.68),rgba(13,9,6,.74) 50%,rgba(12,8,5,.68));
   border-left:1px solid rgba(209,161,91,.18);border-right:1px solid rgba(209,161,91,.18);
-  box-shadow:0 0 70px rgba(0,0,0,.18);backdrop-filter:blur(2px);
+  box-shadow:0 0 34px rgba(0,0,0,.14);
 }
 .hero{padding:38px 6px 22px}
 .hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,470px);align-items:end;gap:28px}
@@ -79,7 +79,7 @@ select{cursor:pointer}
 .section{margin-top:20px}
 .filters-panel{
   padding:15px 17px 13px;border:1px solid rgba(171,127,70,.56);border-radius:12px;
-  background:linear-gradient(135deg,rgba(30,20,13,.82),rgba(14,10,7,.88));box-shadow:0 12px 32px rgba(0,0,0,.18);
+  background:linear-gradient(135deg,rgba(30,20,13,.88),rgba(14,10,7,.92));box-shadow:0 7px 18px rgba(0,0,0,.14);
 }
 .toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:11px}
 .filter-control{min-width:0}
@@ -109,9 +109,9 @@ select{cursor:pointer}
   min-width:0;display:flex;flex-direction:column;overflow:hidden;
   border:1px solid rgba(172,125,66,.7);border-radius:13px;
   background:linear-gradient(155deg,rgba(28,21,16,.97),rgba(12,10,8,.97));
-  box-shadow:0 12px 28px rgba(0,0,0,.27);transition:transform .2s,border-color .2s,box-shadow .2s;
+  box-shadow:0 7px 16px rgba(0,0,0,.2);transition:border-color .16s,box-shadow .16s;
 }
-.book:hover{transform:translateY(-3px);border-color:#d1a05b;box-shadow:0 18px 36px rgba(0,0,0,.4)}
+.book:hover{border-color:#d1a05b;box-shadow:0 10px 22px rgba(0,0,0,.28)}
 .book-cover{
   position:relative;width:100%;height:clamp(238px,23vw,315px);display:flex;align-items:center;justify-content:center;
   overflow:hidden;padding:12px;background:radial-gradient(ellipse at center,rgba(104,72,42,.24),rgba(12,9,7,.92) 72%);
@@ -155,13 +155,13 @@ footer{width:min(1500px,calc(100% - 56px));margin:0 auto;border-top:1px solid rg
 .photo-credit{display:block;margin-top:8px;color:#9b896e;font:10px/1.5 Arial,sans-serif;letter-spacing:.15px}
 .photo-credit a{color:#d2b17c;text-decoration:none}.photo-credit a:hover{text-decoration:underline}
 .detail-overlay{position:fixed;inset:0;z-index:50;display:flex;justify-content:flex-end}
-.detail-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(5px)}
+.detail-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.76)}
 .detail-drawer{
   position:relative;z-index:1;width:min(650px,100%);height:100%;overflow-y:auto;
   border-left:1px solid rgba(210,158,88,.65);background:
     radial-gradient(ellipse at top right,rgba(123,79,36,.18),transparent 42%),
     linear-gradient(160deg,rgba(31,22,15,.99),rgba(11,9,7,.995));
-  box-shadow:-22px 0 55px rgba(0,0,0,.55);animation:drawerIn .22s ease-out;
+  box-shadow:-12px 0 32px rgba(0,0,0,.42);animation:drawerIn .18s ease-out;
 }
 @keyframes drawerIn{from{transform:translateX(28px);opacity:.7}to{transform:translateX(0);opacity:1}}
 .drawer-inner{padding:25px 27px 45px}
@@ -402,7 +402,7 @@ footer{width:min(1500px,calc(100% - 56px));margin:0 auto;border-top:1px solid rg
     const authorFilter = get("authorFilter").value;
     const sort = get("sortMirror").value;
     let shown = books.filter(book => {
-      const searchable = normalize((book.title || "") + " " + (book.author || ""));
+      const searchable = book._searchText || normalize((book.title || "") + " " + (book.author || ""));
       const matchesQuery = searchable.includes(query);
       const rated = typeof book.rating === "number";
       const matchesFilter = filter === "all" ||
@@ -501,11 +501,12 @@ footer{width:min(1500px,calc(100% - 56px));margin:0 auto;border-top:1px solid rg
   }
   async function loadCatalog() {
     try {
-      const response = await fetch("./livros.json",{cache:"no-store"});
+      const response = await fetch("./livros.json",{cache:"no-cache"});
       if (!response.ok) throw new Error("Não foi possível carregar livros.json (" + response.status + ")");
       const data = await response.json();
       if (!data || !Array.isArray(data.records)) throw new Error("Formato inválido no catálogo.");
       books = data.records;
+      books.forEach(book => { book._searchText = normalize((book.title || "") + " " + (book.author || "")); });
       populateFilters();
       get("total").textContent = books.length;
       const ratings = uniqueRatings();
@@ -552,8 +553,21 @@ footer{width:min(1500px,calc(100% - 56px));margin:0 auto;border-top:1px solid rg
     if (event.key === "Escape") closeDetails();
   });
   const backToTop=get("backToTop");
-  function updateBackToTop(){backToTop.classList.toggle("visible",window.scrollY>420)}
-  window.addEventListener("scroll",updateBackToTop,{passive:true});
+  let backToTopVisible = false;
+  let scrollFramePending = false;
+  function updateBackToTop(){
+    const shouldShow = window.scrollY > 420;
+    if (shouldShow !== backToTopVisible) {
+      backToTopVisible = shouldShow;
+      backToTop.classList.toggle("visible",shouldShow);
+    }
+    scrollFramePending = false;
+  }
+  window.addEventListener("scroll",() => {
+    if (scrollFramePending) return;
+    scrollFramePending = true;
+    window.requestAnimationFrame(updateBackToTop);
+  },{passive:true});
   backToTop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
   updateBackToTop();
   loadCatalog();
